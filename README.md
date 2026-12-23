@@ -1,6 +1,6 @@
 ## A Study on Customer's Preference Towards Derivatives Trading with Special Reference to Futures and Options ## 
 
-This project was undertaken as part of my B.Com programme at PSGR Krishnammal College for Women.
+**Academic Project:** Bachelor of Commerce (B.Com)
 
 ## Project Overview
 This project focuses on studying customer preferences towards derivatives trading, with special reference to Futures and Options. It analyses investor awareness, investment behaviour, factors influencing trading decisions and challenges faced in the derivatives market.
