@@ -1,5 +1,10 @@
 # Derivatives Trading – Futures and Options
 
+**Academic Project:** Bachelor of Commerce (B.Com)  
+**Project Title:** A Study on Customers' Preference Towards Derivatives Trading with Special Reference to Futures and Options
+
+This project was undertaken as part of my B.Com programme at PSGR Krishnammal College for Women.
+
 ## Project Overview
 This project focuses on studying customer preferences towards derivatives trading, with special reference to Futures and Options. It analyses investor awareness, investment behaviour, factors influencing trading decisions and challenges faced in the derivatives market.
 
